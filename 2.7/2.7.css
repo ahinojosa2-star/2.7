@@ -1,0 +1,20 @@
+body {
+    font-family: Arial;
+    background-image: url("galaxia.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contenedor {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+
+input, select, button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
